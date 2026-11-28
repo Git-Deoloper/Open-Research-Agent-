@@ -1,0 +1,36 @@
+{
+  "agent evaluation": [
+    {
+      "DOI": "10.99999/synthetic-example-a",
+      "title": [
+        "Synthetic example A"
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2025
+          ]
+        ]
+      },
+      "author": [
+        {
+          "family": "Example"
+        }
+      ]
+    },
+    {
+      "DOI": "10.99999/synthetic-example-b",
+      "title": [
+        "Synthetic example B"
+      ]
+    }
+  ],
+  "agent evaluation limitations": [
+    {
+      "DOI": "10.99999/synthetic-example-b",
+      "title": [
+        "Synthetic example B"
+      ]
+    }
+  ]
+}
